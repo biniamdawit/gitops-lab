@@ -11,7 +11,7 @@ spec:
 
   destinations:
     - server: https://kubernetes.default.svc
-      namespace: demo
+      namespace: myapp
 
   clusterResourceWhitelist:
     - group: ""
